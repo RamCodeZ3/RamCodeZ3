@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="Aram_Musset.png" alt="RamCode Logo"/>
+  <img src="aram.png" alt="RamCode Logo"/>
 </p>
 
 
