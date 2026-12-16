@@ -8,5 +8,5 @@
 
 
 <div align='end'>
-  Edicion: 09/11/2026
+  Edicion: 15/12/2026
 </div>
